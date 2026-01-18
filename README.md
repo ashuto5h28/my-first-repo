@@ -1,1 +1,3 @@
-# my-first-repo
+# my first github repository
+This is my first commit
+
